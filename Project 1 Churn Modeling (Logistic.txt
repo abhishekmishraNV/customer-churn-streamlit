@@ -1,0 +1,20 @@
+Project 1: Churn Modeling (Logistic Regression + SHAP + Streamlit) — Humanized Test Cases
+Test Case 1 – Uploading a valid CSV
+
+I checked if the app accepts a proper CSV file. When I uploaded a valid dataset, it loaded correctly and showed a preview without errors.
+
+Test Case 2 – Getting a churn prediction
+
+After uploading a customer record and clicking “Predict,” the app showed a churn probability. I verified that the output appeared clearly and instantly.
+
+Test Case 3 – Viewing SHAP explanations
+
+I clicked the SHAP analysis button to see if the explanation chart loads. The SHAP plots showed up without breaking the interface.
+
+Test Case 4 – Uploading the wrong file type
+
+I tried uploading a PDF instead of a CSV. The app correctly showed an error telling me the file format wasn’t supported.
+
+Test Case 5 – Handling missing values
+
+I uploaded a CSV with some missing fields. The app either flagged the missing values or processed them based on the preprocessing rules.
